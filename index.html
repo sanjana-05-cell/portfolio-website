@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjana-Portfolio</title>
+    <style>
+        /* Reset and basic styling */
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Poppins', sans-serif; background:linear-gradient(to right, #f5f7fa, #c3cfe2); color:#333; scroll-behavior:smooth; }
+
+        header {
+            background:#4CAF50; color:white; padding:20px 0; text-align:center; position:sticky; top:0; z-index:100; box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+        header h1 { font-size:2.5rem; letter-spacing:2px; animation:fadeIn 2s ease-in; }
+        nav { margin-top:10px; }
+        nav a { color:white; text-decoration:none; margin:0 15px; font-weight:bold; transition:0.3s; }
+        nav a:hover { color:#388E3C; }
+
+        section {
+            padding:60px 20px; margin:20px auto; max-width:900px; background:white;
+            border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.1);
+            opacity:0; transform:translateY(50px); transition:all 0.6s ease-in-out;
+        }
+        section.visible { opacity:1; transform:translateY(0); }
+
+        h2 {
+            color:#4CAF50; margin-bottom:25px; font-size:2rem; position:relative; text-align:center;
+        }
+        h2::after { content:''; display:block; width:80px; height:4px; background:#4CAF50; margin:10px auto 0; border-radius:2px; }
+
+        /* Skills Section */
+        .skill {
+            margin:15px 0;
+        }
+        .skill-name { font-weight:bold; margin-bottom:5px; }
+        .skill-bar {
+            width:100%; background:#ddd; border-radius:10px; overflow:hidden;
+        }
+        .skill-level {
+            height:20px; width:0; background:#4CAF50; border-radius:10px; text-align:right; color:white; padding-right:5px; line-height:20px; font-size:0.9rem;
+        }
+
+        /* Interests */
+        .interests { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+        .interest { background:#4CAF50; color:white; padding:10px 15px; border-radius:20px; transition:0.3s; }
+        .interest:hover { background:#388E3C; }
+
+        /* Projects */
+        .projects-container { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+        .project-card {
+            background:white; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.15); width:300px; overflow:hidden; transition:transform 0.3s, box-shadow 0.3s;
+        }
+        .project-card img { width:100%; height:180px; object-fit:cover; }
+        .project-card .content { padding:15px; }
+        .project-card h3 { margin-bottom:10px; color:#4CAF50; }
+        .project-card p { margin-bottom:10px; font-size:0.95rem; }
+        .project-card a { display:inline-block; margin-top:5px; color:#4CAF50; font-weight:bold; text-decoration:none; }
+        .project-card a:hover { color:#388E3C; }
+        .project-card:hover { transform:translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.2); }
+
+        /* Contact Section */
+        .contact-links a { display:block; margin:10px 0; color:#4CAF50; text-decoration:none; font-weight:bold; }
+        .contact-links a:hover { color:#388E3C; text-decoration:underline; }
+
+        footer { text-align:center; padding:20px; background:#333; color:white; }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:translateY(0); } }
+
+        /* Responsive */
+        @media(max-width:768px) {
+            .projects-container { flex-direction:column; align-items:center; }
+            nav a { display:block; margin:5px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <h1>Sanjana - Portfolio</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about-me">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#interests">Interests</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome</h2>
+        <p>Hello! I am Sanjana, an aspiring ECE student with a passion for web development, programming, and digital creativity. Explore my portfolio to see my skills, projects, and interests.</p>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about-me">
+        <h2>About Me</h2>
+        <p>My name is Sanjana, and I am an enthusiastic beginner in the world of web development. I have always been drawn to creativity, and web development allows me to combine design, logic, and imagination in a way that excites me. I enjoy building clean, simple, and meaningful websites, and every new concept I learn in HTML, CSS, and JavaScript motivates me to explore even more.
+            <br><br>
+            I believe that learning is a continuous journey, and I approach every project—big or small—with curiosity and dedication. Whether I am experimenting with layouts, creating interactive elements, or improving my coding skills, I enjoy the process of making something new from scratch.
+            <br><br>
+            Outside of coding, I love drawing, listening to music, and exploring creative ideas that inspire me. These hobbies help me think differently and add a personal touch to my designs. I enjoy turning everyday thoughts into visual or digital creations, and this blend of creativity and technology is what keeps me passionate about development.
+            <br><br>
+            I am working consistently to improve my skills, take on new challenges, and build projects that reflect my growth. My goal is to become a confident developer who can create user-friendly and engaging websites. I believe that with persistence, creativity, and continuous learning, I can shape a bright future in the field of technology.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skill">
+            <div class="skill-name">HTML & CSS</div>
+            <div class="skill-bar"><div class="skill-level" data-level="90%">90%</div></div>
+        </div>
+        <div class="skill">
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-bar"><div class="skill-level" data-level="85%">85%</div></div>
+        </div>
+        <div class="skill">
+            <div class="skill-name">Python</div>
+            <div class="skill-bar"><div class="skill-level" data-level="80%">80%</div></div>
+        </div>
+        <div class="skill">
+            <div class="skill-name">C Programming</div>
+            <div class="skill-bar"><div class="skill-level" data-level="75%">75%</div></div>
+        </div>
+        <div class="skill">
+            <div class="skill-name">Data Structure And Algorithm</div>
+            <div class="skill-bar"><div class="skill-level" data-level="70%">70%</div></div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests">
+        <h2>Interests</h2>
+        <div class="interests">
+            <div class="interest">Web Development</div>
+            <div class="interest">Project Management</div>
+            <div class="interest">Problem Solving & Continuous learning</div>
+            <div class="interest">Interactive projects</div>
+            <div class="interest">Hackathons & Tech Competitions</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="internship website.jpg" alt="Internship Website">
+                <div class="content">
+                    <h3>Internship Design Website</h3>
+                    <p>Designed a responsive and modern website as part of an internship project to showcase company products and services effectively.</p>
+                    <a href="https://internshipdesignwebsite.netlify.app">View Project</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="animated recipe card.jpg" alt="Animated Recipe Card">
+                <div class="content">
+                    <h3>Animated Recipe Card</h3>
+                    <p>Created an interactive recipe card using HTML, CSS, and JavaScript with smooth animations to make recipes visually appealing.</p>
+                    <a href="https://animatedrecipecard.netlify.app/">View Project</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="editkaro website.jpg" alt="Video Editing Website">
+                <div class="content">
+                    <h3>Video Editing Website</h3>
+                    <p>Developed a portfolio website for showcasing video editing projects, with embedded multimedia and interactive gallery features.</p>
+                    <a href="https://editkaroshowcase.netlify.app/">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-links">
+            <a href="sanjana4832007@gmail.com">sanjana4832007@gmail.com</a>
+            <a href="https://www.linkedin.com/in/sanjana-n-6b10b3344?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
+            <a href="https://github.com/sanjana-05-cell">GitHub</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Sanjana N. All rights reserved.
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Scroll animation
+        const sections = document.querySelectorAll('section');
+        window.addEventListener('scroll', () => {
+            const scrollY = window.pageYOffset;
+            sections.forEach(section => {
+                if(scrollY + window.innerHeight > section.offsetTop + 100){
+                    section.classList.add('visible');
+                }
+            });
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e){
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior:'smooth' });
+            });
+        });
+
+        // Skill bar animation
+        const skillLevels = document.querySelectorAll('.skill-level');
+        skillLevels.forEach(skill => {
+            const level = skill.getAttribute('data-level');
+            setTimeout(() => {
+                skill.style.width = level;
+            }, 500);
+        });
+    </script>
+</body>
+</html>
